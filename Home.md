@@ -1,3 +1,3 @@
 # Welcome to the **TwistOAuth** wiki!
 
-Feel free Paste your Tips or Snippets here.
+Feel free paste your Tips or Snippets here.
